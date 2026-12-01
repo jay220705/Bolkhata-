@@ -1,0 +1,6 @@
+node_modules
+dist
+.git
+.playwright-cli
+stitch_bolkhata_voice_native_kirana_ledger
+*.zip

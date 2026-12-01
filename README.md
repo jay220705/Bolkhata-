@@ -1,56 +1,52 @@
-# BolKhata — Voice-First AI Ledger & Inventory Copilot for Bharat
+# BolKhata
 
-BolKhata is a mobile-first, voice-native digital khata, inventory, and GST copilot built for Indian kirana store owners, street vendors, and micro-merchants. Shopkeepers speak naturally in **Hindi, Gujarati, Marathi, Tamil, or Hinglish**—without touching a keyboard during busy counter hours.
+BolKhata is a mobile-first voice ledger prototype for kirana stores and neighbourhood merchants. It follows the supplied Stitch direction: bold figures, clear cash/UPI/udhaar states, a large voice action and quick one-hand customer and stock workflows.
 
-## Quick Start (Docker — One Command)
+## Start the app
 
-```bash
-docker compose up --build
-```
+The app has no required environment variables, API keys, account setup or backend service.
 
-Open **http://localhost:3000** in your browser (recommended: mobile viewport `390x844` or any phone browser).
-
-> **No secret keys required:** BolKhata starts immediately with zero `.env` file or API keys, powered by seeded IndexedDB counter data, browser Web Speech API (`SpeechRecognition`), and built-in **Try Voice** presets.
-
-## Local Development (Without Docker)
-
-```bash
+```sh
 npm install
 npm run dev
 ```
 
-Run automated tests and lint:
+Open the local URL Vite prints. For the container setup:
 
-```bash
-npm test
-npm run lint
-npm run build
+```sh
+docker compose up --build
 ```
 
-## Optional Environment Variables
+Then open [http://localhost:3000](http://localhost:3000). Docker builds a static React app and serves it from Nginx.
 
-If you want to connect a live Wispr Flow API key via environment variables, copy `.env.example` to `.env`:
+## Prototype flows
 
-```bash
-cp .env.example .env
-```
+- **Bol:** Hold the centre microphone and speak a sale or khata query. The app uses browser speech recognition when available, speaks confirmation through browser text-to-speech, and never changes the ledger until the green confirmation button is pressed.
+- **No microphone?** Tap **Try a phrase** and choose a ready-made example or enter a phrase. The same parser, review card and confirmation path are used.
+- **Review and correction:** Confirm cards show the matched customer, line items, total, amount received and balance due. Amounts can be edited in place or corrected with a follow-up phrase such as “Nahi, total 230 rupaye hai”.
+- **Duplicate names:** “Ramesh bhai” finds both demo Ramesh customers and asks which khata to use.
+- **Khata:** Search and filter customers, expand a ledger, create a customer, record a confirmed payment, or open a prefilled WhatsApp reminder. Seed customer phone numbers are blank; add a real number before sending.
+- **Stock & GST:** Adjust stock, see reorder warnings and export a daily CSV or browser-printable PDF. GST is clearly marked as a blended 5% planning estimate, not a filing calculation.
+- **Offline:** Customer, stock and transaction records live in IndexedDB. A service worker caches the app shell. New entries are saved locally with a sync-queue status; the prototype's sync adapter marks them locally synced because there is no server configured.
 
-Or enter your Wispr Flow API key directly inside the in-app **Settings** icon. If no key is set, the app displays a clear **"Wispr Flow key not set — using Browser Speech + Counter Presets"** notice and continues working seamlessly.
+## Voice and service boundaries
 
-## Key Implemented Flows
+The prototype uses the browser Web Speech API for no-key capture and the browser speech synthesizer for spoken confirmation. Browser speech recognition availability depends on the browser, device, language pack and microphone permission. If unavailable, the sample phrase flow remains usable.
 
-1. **Voice Capture & Dashboard**: `Cash Today`, `UPI Today`, and `Total Udhaar` summary cards with an `80px` **Hold to Speak** thumb button and **Hands-Free Mode** toggle.
-2. **Structured Parsing & Audio/Visual Confirmation**: Parses colloquial Indian numbers (`dedh sau`, `paune do sau`, `dhai kilo`) and regional item synonyms (`cheeni`/`sakkar`, `aata`/`lot`, `tel`/`oil`), renders a high-contrast Confirmation Card, and speaks confirmation via TTS.
-3. **Edge-Case Resilience**:
-   - **Shop Noise / Missing Amounts**: Vibrates, highlights missing fields in amber, speaks a retry prompt, and blocks partial commits.
-   - **Duplicate Customer Disambiguation**: Detects ties (e.g., `Ramesh Patel` vs. `Ramesh Sharma`) and prompts *"Kaunse Ramesh bhai? Patel ya Sharma?"*.
-   - **In-Place Voice Corrections**: Updates a single field (e.g., *"Nahi, total 230 rupaye hai"*) without re-recording.
-   - **Offline Queue**: Stores offline entries in browser IndexedDB (`Saved Offline`) and sequentially syncs when back online.
-4. **Khata & Stock/GST Tabs**: Filterable customer ledgers with one-tap **WhatsApp Receipt / Reminder** (`wa.me`) links, color-coded low-stock alerts, and one-click **CSV & PDF** daily GST summary exports.
+Wispr Flow can dictate into the phrase field from the user's device when installed. A production Wispr Flow service connection should be added through a secure server-side adapter if an approved API or integration is available; provider secrets should not be placed in browser code. The deterministic local parser currently covers the included Hindi/Hinglish product aliases, quantities and colloquial amounts.
 
-## Submission Files
+All customer and transaction data in the first-run experience is illustrative demo data. Clearing this site's browser storage resets it.
 
-- `docker-compose.yml`, `Dockerfile`, `nginx.conf` — One-command container launch on port `3000`
-- `.env.example` — Optional environment variable placeholders
-- `BolKhata_Pitch_Deck.pdf` — Text-based pitch deck covering Problem, Solution, Market, Dependencies & Fallback Plan, and Launch Plan
-- `DEMO_VIDEO_SCRIPT.md` — Under-3-minute YouTube demo recording script
+## Stack
+
+- React 18 and Vite
+- Tailwind CSS with a small design-token extension and handcrafted responsive component styles
+- IndexedDB for local customer, inventory, transaction, summary and sync-queue stores
+- Service worker for app-shell caching
+- Nginx container, exposed at port 3000 through Docker Compose
+
+No server, AI model, or secret key is needed to open the main screen.
+
+## Submission materials
+
+The public repository also retains `BolKhata_Pitch_Deck.pdf` and `DEMO_VIDEO_SCRIPT.md` for the hackathon handoff. The script matches the prototype flows above.
