@@ -1,0 +1,1401 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 1316
+>>
+stream
+0.200025 w
+0 G
+0.06 0.32 0.2 rg
+0. 540. 960. -540. re
+f
+0.85 0.47 0.02 rg
+48. 450. 88. -8. re
+f
+BT
+/F2 50 Tf
+57.4999999999999929 TL
+1. g
+48. 380. Td
+(BolKhata) Tj
+ET
+BT
+/F1 22 Tf
+25.2999999999999972 TL
+0.863 0.961 0.91 rg
+48. 335. Td
+(Voice-First AI Ledger, Inventory & Udhaar Copilot for Bharat) Tj
+ET
+0.04 0.24 0.15 rg
+62. 295. m
+898. 295. l
+905.7319864976310555 295. 912. 288.7319864976311123 912. 281. c
+912. 159. l
+912. 151.2680135023688877 904.2680135023689445 145. 898. 145. c
+62. 145. l
+54.2680135023688877 145. 48. 152.7319864976311123 48. 159. c
+48. 281. l
+48. 288.7319864976311123 55.7319864976311123 295. 62. 295. c
+h
+f
+BT
+/F2 15 Tf
+17.25 TL
+0.992 0.878 0.278 rg
+72. 258. Td
+(HOW COUNTER BOOKKEEPING CHANGES:) Tj
+ET
+BT
+/F1 16 Tf
+18.3999999999999986 TL
+1. g
+72. 228. Td
+(Shopkeeper holds one button and speaks naturally in Hindi, Gujarati, Marathi, Tamil, or Hinglish: "Ramesh bhai ke) Tj
+T* (khate mein 2 kg cheeni aur 1 litre tel likho, total 230 rupaye, 100 cash mila, baaki udhaar." In under 4 seconds,) Tj
+T* (BolKhata updates udhaar, deducts stock, logs GST, speaks confirmation, and drafts a 1-tap WhatsApp receipt.) Tj
+ET
+BT
+/F2 14 Tf
+16.0999999999999979 TL
+0.82 0.98 0.898 rg
+48. 75. Td
+(Built with React + Tailwind + IndexedDB + Wispr Flow STT  |  Offline-First  |  Zero Keyboard Required) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 3555
+>>
+stream
+0.200025 w
+0 G
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.06 0.32 0.2 rg
+0. 540. 960. -14. re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.851 0.467 0.024 rg
+48. 488. Td
+(PROBLEM & SOLUTION) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 452. Td
+(Why Digital Khata Apps Fail at Busy Indian Counters) Tj
+ET
+0.84 0.83 0.78 RG
+1. w
+48. 434. m
+912. 434. l
+S
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+48. 25. Td
+(BolKhata — Voice-First Ledger & Inventory Copilot \(Powered by Wispr Flow\)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+855. 25. Td
+(Slide 2 of 7) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+60. 410. m
+451. 410. l
+457.627416997969533 410. 463. 404.627416997969533 463. 398. c
+463. 72. l
+463. 65.372583002030467 456.372583002030467 60. 451. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 398. l
+48. 404.627416997969533 54.6274169979695188 410. 60. 410. c
+h
+B
+0.85 0.47 0.02 rg
+48. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.851 0.467 0.024 rg
+68. 378. Td
+(THE PROBLEM \(WHO & WHY\)) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 352. Td
+(• Who has it: Kirana store owners, street vendors, and small) Tj
+T* (local traders across Tier-1, Tier-2, and Tier-3 India face this) Tj
+T* (multiple times every hour.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 290. Td
+(• Keyboard friction: Existing bookkeeping apps rely on tiny) Tj
+T* (English keyboards and drop-downs. Stopping to type for 40) Tj
+T* (seconds breaks counter flow while weighing goods or handling) Tj
+T* (cash.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 210. Td
+(• Revenue leakage: Shopkeepers skip recording small Rs.) Tj
+T* (50-Rs. 300 credit \(udhaar\) sales or lose paper slips \(kachi) Tj
+T* (parchi\), directly hurting family take-home income.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 148. Td
+(• Nightly tax: Merchants spend ~60 minutes every night) Tj
+T* (manually reconciling notebooks.) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+509. 410. m
+900. 410. l
+906.6274169979694761 410. 912. 404.627416997969533 912. 398. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+509. 60. l
+502.372583002030467 60. 497. 66.627416997969533 497. 72. c
+497. 398. l
+497. 404.627416997969533 503.627416997969533 410. 509. 410. c
+h
+B
+0.06 0.32 0.2 rg
+497. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.059 0.318 0.196 rg
+517. 378. Td
+(THE SOLUTION \(BOLKHATA BY VOICE\)) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 352. Td
+(• Zero-typing voice capture: One 80px Hold-to-Speak button) Tj
+T* (\(plus Hands-Free mode\) powered by Wispr Flow converts) Tj
+T* (messy counter speech into structured JSON in <2 seconds.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 290. Td
+(• Handles real Bharat speech: Understands colloquial fractions) Tj
+T* (\("dedh sau", "paune do sau", "dhai kilo"\) and regional) Tj
+T* (synonyms \("cheeni/sakkar", "aata/lot", "tel/oil"\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 228. Td
+(• Never saves silent errors: Plays spoken confirmation in the) Tj
+T* (shopkeeper's language + slides up a large visual card with) Tj
+T* (in-place voice fixes \("Nahi, total 230 rupaye hai"\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 166. Td
+(• Atomic counter workflow: Updates udhaar, deducts inventory,) Tj
+T* (computes GST, and surfaces a 1-tap WhatsApp receipt.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 3171
+>>
+stream
+1.2 w
+0.86 0.88 0.9 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.06 0.32 0.2 rg
+0. 540. 960. -14. re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.851 0.467 0.024 rg
+48. 488. Td
+(WHO IT IS FOR) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 452. Td
+(Target Users & Market Opportunity in India) Tj
+ET
+0.84 0.83 0.78 RG
+1. w
+48. 434. m
+912. 434. l
+S
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+48. 25. Td
+(BolKhata — Voice-First Ledger & Inventory Copilot \(Powered by Wispr Flow\)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+855. 25. Td
+(Slide 3 of 7) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+60. 410. m
+451. 410. l
+457.627416997969533 410. 463. 404.627416997969533 463. 398. c
+463. 72. l
+463. 65.372583002030467 456.372583002030467 60. 451. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 398. l
+48. 404.627416997969533 54.6274169979695188 410. 60. 410. c
+h
+B
+0.06 0.32 0.2 rg
+48. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.059 0.318 0.196 rg
+68. 378. Td
+(PRIMARY USER PERSONA) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 352. Td
+(• Kirana store owners, vegetable/fruit vendors, dairy booths,) Tj
+T* (hardware/medical micro-shops, and local service providers) Tj
+T* (\(ages 25–60\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 290. Td
+(• Run solo or with 1 family helper for 12–14 hours/day in noisy) Tj
+T* (markets across Tier-1, Tier-2, and Tier-3 towns.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 246. Td
+(• Comfortable using WhatsApp voice notes and UPI QR codes) Tj
+T* (daily, but avoid English-heavy keyboard ledger software.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 202. Td
+(• Languages supported: Hindi, Gujarati, Marathi, Tamil, and) Tj
+T* (code-mixed Hinglish.) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+509. 410. m
+900. 410. l
+906.6274169979694761 410. 912. 404.627416997969533 912. 398. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+509. 60. l
+502.372583002030467 60. 497. 66.627416997969533 497. 72. c
+497. 398. l
+497. 404.627416997969533 503.627416997969533 410. 509. 410. c
+h
+B
+0.85 0.47 0.02 rg
+497. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.851 0.467 0.024 rg
+517. 378. Td
+(MARKET SCALE & IMPACT) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 352. Td
+(• 12+ million kirana stores, street vendors, and) Tj
+T* (micro-merchants across India.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 308. Td
+(• 150+ million neighbourhood households purchasing daily) Tj
+T* (groceries on recurring monthly credit \(udhaar\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 264. Td
+(• Counter Speed: Drops transaction logging from ~40 seconds) Tj
+T* (\(typing/writing\) to under 5 seconds by voice.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 220. Td
+(• Cashflow Recovery: Targets >=20% drop in unrecorded) Tj
+T* (udhaar leaks, 25% faster dues collection via automated 1-tap) Tj
+T* (WhatsApp reminders, and 0-minute nightly reconciliation.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 3783
+>>
+stream
+1.2 w
+0.86 0.88 0.9 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.06 0.32 0.2 rg
+0. 540. 960. -14. re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.851 0.467 0.024 rg
+48. 488. Td
+(PRODUCT ARCHITECTURE) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 452. Td
+(Built for Real Indian Market Edge Cases) Tj
+ET
+0.84 0.83 0.78 RG
+1. w
+48. 434. m
+912. 434. l
+S
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+48. 25. Td
+(BolKhata — Voice-First Ledger & Inventory Copilot \(Powered by Wispr Flow\)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+855. 25. Td
+(Slide 4 of 7) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+60. 410. m
+311. 410. l
+317.627416997969533 410. 323. 404.627416997969533 323. 398. c
+323. 72. l
+323. 65.372583002030467 316.372583002030467 60. 311. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 398. l
+48. 404.627416997969533 54.6274169979695188 410. 60. 410. c
+h
+B
+0.06 0.32 0.2 rg
+48. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.059 0.318 0.196 rg
+68. 378. Td
+(1. VOICE TO JSON) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 352. Td
+(• Dashboard shows Cash Today, UPI) Tj
+T* (Today, and Total Udhaar.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 308. Td
+(• Wispr Flow STT captures fast counter) Tj
+T* (speech.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 264. Td
+(• Deterministic NLP extracts customer,) Tj
+T* (items[], total, paid, udhaar, and) Tj
+T* (payment mode.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 202. Td
+(• Speaks confirmation aloud via TTS.) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+354. 410. m
+605. 410. l
+611.6274169979694761 410. 617. 404.627416997969533 617. 398. c
+617. 72. l
+617. 65.372583002030467 610.3725830020305239 60. 605. 60. c
+354. 60. l
+347.372583002030467 60. 342. 66.627416997969533 342. 72. c
+342. 398. l
+342. 404.627416997969533 348.627416997969533 410. 354. 410. c
+h
+B
+0.85 0.47 0.02 rg
+342. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.851 0.467 0.024 rg
+362. 378. Td
+(2. SAFETY & FIXES) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+362. 352. Td
+(• Noise / Low Confidence: Vibrates) Tj
+T* (once, highlights missing field in amber,) Tj
+T* (prompts by voice, and blocks partial) Tj
+T* (saves.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+362. 272. Td
+(• Duplicate Names: "Ramesh bhai") Tj
+T* (shows Ramesh Patel vs Ramesh) Tj
+T* (Sharma cards and asks by voice.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+362. 210. Td
+(• In-Place Fix: "Nahi, total 230 rupaye) Tj
+T* (hai" patches only total_amount and) Tj
+T* (recalculates balance.) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+648. 410. m
+900. 410. l
+906.6274169979694761 410. 912. 404.627416997969533 912. 398. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+648. 60. l
+641.3725830020305239 60. 636. 66.627416997969533 636. 72. c
+636. 398. l
+636. 404.627416997969533 642.6274169979694761 410. 648. 410. c
+h
+B
+0.06 0.32 0.2 rg
+636. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.059 0.318 0.196 rg
+656. 378. Td
+(3. ATOMIC & OFFLINE) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+656. 352. Td
+(• Single IndexedDB commit updates) Tj
+T* (customer udhaar, deducts SKU stock,) Tj
+T* (and logs GST slabs \(0%, 5%, 12%,) Tj
+T* (18%\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+656. 272. Td
+(• Spotty Market Internet: Saves audio +) Tj
+T* (JSON in IndexedDB offline_queue with) Tj
+T* ("Saved Offline" badge and auto-syncs) Tj
+T* (sequentially.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+656. 192. Td
+(• 1-Tap WhatsApp receipts & CSV/PDF) Tj
+T* (GST export.) Tj
+ET
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 3416
+>>
+stream
+1.2 w
+0.86 0.88 0.9 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.06 0.32 0.2 rg
+0. 540. 960. -14. re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.851 0.467 0.024 rg
+48. 488. Td
+(DEPENDENCIES & FALLBACK PLAN) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 452. Td
+(What BolKhata Depends On — And If Services Cost More or Fail) Tj
+ET
+0.84 0.83 0.78 RG
+1. w
+48. 434. m
+912. 434. l
+S
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+48. 25. Td
+(BolKhata — Voice-First Ledger & Inventory Copilot \(Powered by Wispr Flow\)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+855. 25. Td
+(Slide 5 of 7) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+60. 410. m
+451. 410. l
+457.627416997969533 410. 463. 404.627416997969533 463. 398. c
+463. 72. l
+463. 65.372583002030467 456.372583002030467 60. 451. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 398. l
+48. 404.627416997969533 54.6274169979695188 410. 60. 410. c
+h
+B
+0.06 0.32 0.2 rg
+48. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.059 0.318 0.196 rg
+68. 378. Td
+(CORE SERVICES & DEPENDENCIES) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 352. Td
+(• Speech-to-Text \(Primary\): Wispr Flow API for fast,) Tj
+T* (accent-tolerant multilingual transcription.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 308. Td
+(• Speech-to-Text \(Built-in Fallback\): Browser native Web) Tj
+T* (Speech API \(SpeechRecognition hi-IN / gu-IN / mr-IN / ta-IN\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 264. Td
+(• Extraction & Matching Engine: 100% local deterministic) Tj
+T* (JavaScript parser \(numberParser, skuMatcher, voiceParser\) —) Tj
+T* (zero cloud LLM API calls.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 202. Td
+(• Persistence, Receipts & Export: Browser IndexedDB,) Tj
+T* (WhatsApp wa.me deep links, and client-side jsPDF \(no) Tj
+T* (backend DB or paid WhatsApp BSP required\).) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+509. 410. m
+900. 410. l
+906.6274169979694761 410. 912. 404.627416997969533 912. 398. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+509. 60. l
+502.372583002030467 60. 497. 66.627416997969533 497. 72. c
+497. 398. l
+497. 404.627416997969533 503.627416997969533 410. 509. 410. c
+h
+B
+0.85 0.47 0.02 rg
+497. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.851 0.467 0.024 rg
+517. 378. Td
+(IF SERVICES GET COSTLY OR STOP WORKING) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 352. Td
+(• If Wispr Flow API is costly, rate-limited, or unreachable:) Tj
+T* (BolKhata automatically falls back to free browser Web Speech) Tj
+T* (API + local NLP, keeping unit AI cost at Rs. 0/transaction.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 290. Td
+(• If mobile internet drops in crowded markets: Entries + audio) Tj
+T* (buffer persist locally in IndexedDB offline_queue and sync) Tj
+T* (sequentially later.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 228. Td
+(• If WhatsApp deep-links are unavailable: Built-in 1-tap Copy) Tj
+T* (Receipt lets merchants paste into SMS or WhatsApp anytime.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 184. Td
+(• Zero per-token LLM bill: Deterministic local parsing ensures) Tj
+T* (predictable margins on Rs. 99-Rs. 199/month SaaS plans.) Tj
+ET
+endstream
+endobj
+13 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 14 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 3723
+>>
+stream
+1.2 w
+0.86 0.88 0.9 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.06 0.32 0.2 rg
+0. 540. 960. -14. re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.851 0.467 0.024 rg
+48. 488. Td
+(LAUNCH & GROWTH PLAN) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 452. Td
+(How We Reach First Users and Scale Across Bharat) Tj
+ET
+0.84 0.83 0.78 RG
+1. w
+48. 434. m
+912. 434. l
+S
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+48. 25. Td
+(BolKhata — Voice-First Ledger & Inventory Copilot \(Powered by Wispr Flow\)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+855. 25. Td
+(Slide 6 of 7) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+60. 410. m
+311. 410. l
+317.627416997969533 410. 323. 404.627416997969533 323. 398. c
+323. 72. l
+323. 65.372583002030467 316.372583002030467 60. 311. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 398. l
+48. 404.627416997969533 54.6274169979695188 410. 60. 410. c
+h
+B
+0.06 0.32 0.2 rg
+48. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.059 0.318 0.196 rg
+68. 378. Td
+(PHASE 1: FIRST 50 SHOPS) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 352. Td
+(• Weeks 1–4: Direct counter) Tj
+T* (onboarding across 2–3 dense) Tj
+T* (neighbourhood markets \(e.g.,) Tj
+T* (Ahmedabad, Surat, Pune\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 272. Td
+(• 5-minute live counter demo:) Tj
+T* (Shopkeeper speaks 3 real entries and) Tj
+T* (sends 1 WhatsApp receipt.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 210. Td
+(• Measure real-world entry time \(<5s\),) Tj
+T* (voice adoption \(>85%\), and) Tj
+T* (missed-entry recovery.) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+354. 410. m
+605. 410. l
+611.6274169979694761 410. 617. 404.627416997969533 617. 398. c
+617. 72. l
+617. 65.372583002030467 610.3725830020305239 60. 605. 60. c
+354. 60. l
+347.372583002030467 60. 342. 66.627416997969533 342. 72. c
+342. 398. l
+342. 404.627416997969533 348.627416997969533 410. 354. 410. c
+h
+B
+0.85 0.47 0.02 rg
+342. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.851 0.467 0.024 rg
+362. 378. Td
+(PHASE 2: CHANNEL SCALE) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+362. 352. Td
+(• Months 2–4: Partner with local FMCG) Tj
+T* (wholesalers, grain mandis, and kirana) Tj
+T* (trade associations.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+362. 290. Td
+(• Wholesale sales reps already visit) Tj
+T* (30–50 kiranas weekly; bundle BolKhata) Tj
+T* (QR onboarding during restock visits.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+362. 228. Td
+(• Local-language video shorts on) Tj
+T* (WhatsApp Status & YouTube Shorts) Tj
+T* (showing 4-second udhaar entry.) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+648. 410. m
+900. 410. l
+906.6274169979694761 410. 912. 404.627416997969533 912. 398. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+648. 60. l
+641.3725830020305239 60. 636. 66.627416997969533 636. 72. c
+636. 398. l
+636. 404.627416997969533 642.6274169979694761 410. 648. 410. c
+h
+B
+0.06 0.32 0.2 rg
+636. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.059 0.318 0.196 rg
+656. 378. Td
+(PHASE 3: VIRAL & REVENUE) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+656. 352. Td
+(• Months 5–12: Every WhatsApp receipt) Tj
+T* (and udhaar reminder carries "Sent via) Tj
+T* (BolKhata" — turning 150+) Tj
+T* (customers/day into organic referrals to) Tj
+T* (nearby shops.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+656. 254. Td
+(• Freemium model: Free voice khata +) Tj
+T* (reminders; paid Rs. 149/mo Pro tier for) Tj
+T* (multi-staff sync, supplier billing & GST) Tj
+T* (exports.) Tj
+ET
+endstream
+endobj
+15 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 960. 540.]
+/Contents 16 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 3108
+>>
+stream
+1.2 w
+0.86 0.88 0.9 RG
+0.97 0.96 0.94 rg
+0. 540. 960. -540. re
+f
+0.06 0.32 0.2 rg
+0. 540. 960. -14. re
+f
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.851 0.467 0.024 rg
+48. 488. Td
+(PROTOTYPE & KPIS) Tj
+ET
+BT
+/F2 28 Tf
+32.1999999999999957 TL
+0.067 0.094 0.153 rg
+48. 452. Td
+(Working Prototype Today & 30-Day Success Signals) Tj
+ET
+0.84 0.83 0.78 RG
+1. w
+48. 434. m
+912. 434. l
+S
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+48. 25. Td
+(BolKhata — Voice-First Ledger & Inventory Copilot \(Powered by Wispr Flow\)) Tj
+ET
+BT
+/F1 11 Tf
+12.6499999999999986 TL
+0.294 0.333 0.388 rg
+855. 25. Td
+(Slide 7 of 7) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+60. 410. m
+451. 410. l
+457.627416997969533 410. 463. 404.627416997969533 463. 398. c
+463. 72. l
+463. 65.372583002030467 456.372583002030467 60. 451. 60. c
+60. 60. l
+53.3725830020304812 60. 48. 66.627416997969533 48. 72. c
+48. 398. l
+48. 404.627416997969533 54.6274169979695188 410. 60. 410. c
+h
+B
+0.06 0.32 0.2 rg
+48. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.059 0.318 0.196 rg
+68. 378. Td
+(30-DAY REAL-WORLD SUCCESS METRICS) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 352. Td
+(• Counter Speed: <5 seconds per transaction by voice \(down) Tj
+T* (from ~40 seconds typing/writing\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 308. Td
+(• Nightly Time Saved: 0 minutes end-of-day reconciliation) Tj
+T* (\(down from 60 minutes\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 264. Td
+(• Cashflow Recovery: >=20% reduction in unrecorded udhaar) Tj
+T* (leaks and 25% faster credit collection via 1-tap WhatsApp) Tj
+T* (reminders.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+68. 202. Td
+(• True Voice Adoption: >70% Day-30 daily retention with 85%+) Tj
+T* (entries logged purely by voice without opening the keyboard.) Tj
+ET
+1. g
+0.86 0.88 0.9 RG
+1.2 w
+509. 410. m
+900. 410. l
+906.6274169979694761 410. 912. 404.627416997969533 912. 398. c
+912. 72. l
+912. 65.372583002030467 905.3725830020305239 60. 900. 60. c
+509. 60. l
+502.372583002030467 60. 497. 66.627416997969533 497. 72. c
+497. 398. l
+497. 404.627416997969533 503.627416997969533 410. 509. 410. c
+h
+B
+0.85 0.47 0.02 rg
+497. 398. 6. -326. re
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+0.851 0.467 0.024 rg
+517. 378. Td
+(PROTOTYPE READY TO RUN) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 352. Td
+(• 1-Command Docker Launch: docker compose up --build) Tj
+T* (serves the full app at http://localhost:3000 with zero secret) Tj
+T* (keys.) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 290. Td
+(• 3 Complete Tabs: Bol \(Voice Home + 80px Hold-to-Speak\),) Tj
+T* (Khata \(Customer Ledgers & Bulk Reminders\), Stock & GST) Tj
+T* (\(Low-stock alerts + 1-click CSV & PDF GST export\).) Tj
+ET
+BT
+/F1 13.5 Tf
+15.5249999999999986 TL
+0.067 0.094 0.153 rg
+517. 228. Td
+(• Verified Core Engine: Automated Vitest unit suite covering) Tj
+T* (Indian colloquial numbers, regional SKUs, duplicate customer) Tj
+T* (disambiguation, in-place voice fixes, and offline sync.) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R ]
+/Count 7
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+27 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+28 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+29 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+30 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 17 0 R
+/F2 18 0 R
+/F3 19 0 R
+/F4 20 0 R
+/F5 21 0 R
+/F6 22 0 R
+/F7 23 0 R
+/F8 24 0 R
+/F9 25 0 R
+/F10 26 0 R
+/F11 27 0 R
+/F12 28 0 R
+/F13 29 0 R
+/F14 30 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+31 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261201200332+05'30')
+>>
+endobj
+32 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 33
+0000000000 65535 f 
+0000023197 00000 n 
+0000025058 00000 n 
+0000000015 00000 n 
+0000000120 00000 n 
+0000001488 00000 n 
+0000001593 00000 n 
+0000005200 00000 n 
+0000005305 00000 n 
+0000008528 00000 n 
+0000008634 00000 n 
+0000012470 00000 n 
+0000012577 00000 n 
+0000016046 00000 n 
+0000016153 00000 n 
+0000019929 00000 n 
+0000020036 00000 n 
+0000023293 00000 n 
+0000023419 00000 n 
+0000023550 00000 n 
+0000023684 00000 n 
+0000023822 00000 n 
+0000023946 00000 n 
+0000024075 00000 n 
+0000024207 00000 n 
+0000024343 00000 n 
+0000024471 00000 n 
+0000024598 00000 n 
+0000024727 00000 n 
+0000024860 00000 n 
+0000024962 00000 n 
+0000025311 00000 n 
+0000025397 00000 n 
+trailer
+<<
+/Size 33
+/Root 32 0 R
+/Info 31 0 R
+/ID [ <2EFEA8D9A95490DB1CF92D2329F9D7BE> <2EFEA8D9A95490DB1CF92D2329F9D7BE> ]
+>>
+startxref
+25501
+%%EOF

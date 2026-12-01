@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-size: 18px;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Gujarati", "Noto Sans Tamil", sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-size: 18px;
+    line-height: 1.45;
+    background-color: #F6F4EF;
+    color: #111827;
+    overscroll-behavior-y: contain;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 1.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+@keyframes slideUpSheet {
+  from {
+    transform: translateY(28px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slideUpSheet 0.22s ease-out forwards;
+}
+
+@keyframes voiceWave {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-wave-1 { animation: voiceWave 0.7s ease-in-out infinite 0.0s; }
+.animate-wave-2 { animation: voiceWave 0.7s ease-in-out infinite 0.15s; }
+.animate-wave-3 { animation: voiceWave 0.7s ease-in-out infinite 0.3s; }
+.animate-wave-4 { animation: voiceWave 0.7s ease-in-out infinite 0.45s; }
